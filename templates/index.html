@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d2a">
+  <title>Ayush AI · Learning Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Ayush AI home"><span class="brand-mark">A<span>+</span></span><span>AYUSH<span class="brand-dot">.</span>AI</span></a>
+      <div class="top-actions">
+        <div class="online"><i></i> LEARNING MODE</div>
+        <label class="language-wrap"><span class="sr-only">Voice language</span>
+          <select id="language" aria-label="Voice language"><option value="auto">AUTO</option><option value="en-US">ENGLISH</option><option value="hi-IN">हिंदी</option></select>
+        </label>
+      </div>
+    </header>
+
+    <section class="mission" aria-labelledby="mission-title">
+      <div class="mission-copy">
+        <p class="eyebrow"><span></span> YOUR PERSONAL LEARNING LAB</p>
+        <h1 id="mission-title">Grow your <em>curiosity.</em><br>Build your future.</h1>
+        <p class="mission-text">Ask questions. Try ideas. Learn something brilliant today with your own friendly AI teammate.</p>
+        <div class="mission-stats"><div><b>01</b><span>question<br>at a time</span></div><div><b>∞</b><span>things to<br>explore</span></div><div><b>AI</b><span>always<br>curious</span></div></div>
+      </div>
+      <div class="play-scene" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="spark s1">✦</div><div class="spark s2">+</div><div class="spark s3">✦</div>
+        <div class="planet"><i></i><i></i><i></i></div>
+        <div class="kid kid-one"><div class="hair"></div><div class="face"><i></i><i></i><b></b></div><div class="shirt"></div><div class="arm arm-left"></div><div class="arm arm-right"></div><div class="leg l-one"></div><div class="leg l-two"></div></div>
+        <div class="kid kid-two"><div class="hair"></div><div class="face"><i></i><i></i><b></b></div><div class="shirt"></div><div class="arm arm-left"></div><div class="arm arm-right"></div><div class="leg l-one"></div><div class="leg l-two"></div></div>
+        <div class="bot"><div class="bot-antenna"></div><div class="bot-head"><i></i><i></i><b></b></div><div class="bot-body"><span>✦</span></div><div class="bot-arm a-left"></div><div class="bot-arm a-right"></div></div>
+        <p class="scene-label">LEARN · PLAY · CREATE</p>
+      </div>
+    </section>
+
+    <section class="workspace" aria-labelledby="talk-title">
+      <aside class="side-panel">
+        <p class="eyebrow"><span></span> TODAY'S QUEST</p>
+        <h2>What will you<br><em>discover?</em></h2>
+        <div class="quest-card"><span class="quest-icon">✦</span><div><small>AI COACH</small><strong id="status">Ready to listen</strong></div></div>
+        <button id="clear" class="new-chat"><span>+</span> New adventure</button>
+      </aside>
+
+      <div class="chat-panel">
+        <div class="chat-heading"><div><p class="eyebrow"><span></span> TALK TO AYUSH AI</p><h2 id="talk-title">Let’s make ideas <em>move.</em></h2></div><div class="assistant-chip"><span>✦</span> AYUSH AI</div></div>
+        <div class="quick" aria-label="Starter questions">
+          <button data-message="Ayush, teach me a Python concept in simple English."><span>⌘</span> Learn Python</button>
+          <button data-message="Ayush, mujhe ek mazedaar paheli sunao."><span>◈</span> Hindi riddle</button>
+          <button data-message="Ayush, ask me one DSA practice question and give a hint only."><span>↗</span> DSA mission</button>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"><div class="welcome-message"><span>✦</span><p>Hi Ayush! I’m ready when you are. Start your question with <b>“Ayush,”</b> and we’ll learn together.</p></div></div>
+        <form id="form" class="composer">
+          <button type="button" id="mic" class="mic" title="Speak to Ayush AI" aria-label="Start microphone"><span></span></button>
+          <textarea id="input" rows="1" placeholder="Ayush, let’s learn about the solar system…" required></textarea>
+          <button type="submit" id="send" class="send" aria-label="Send message">SEND <b>↗</b></button>
+        </form>
+        <p class="footnote">Press Enter to send · Shift + Enter for a new line · Voice works best in Chrome or Edge</p>
+      </div>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
